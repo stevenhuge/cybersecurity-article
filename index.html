@@ -1,27 +1,71 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" dir="ltr">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     
+    <!-- SEO Meta Tags Utama -->
     <title>Panduan Lengkap Cybersecurity: Menjaga Keamanan Data di Era Digital</title>
-    <meta name="description" content="Pelajari apa itu cybersecurity, jenis-jenis ancaman cyber seperti malware dan phishing, serta panduan praktis melindungi data pribadi Anda dari hacker.">
+    <meta name="description" content="Pelajari apa itu cybersecurity, jenis-jenis ancaman siber seperti malware dan phishing, serta 5 langkah praktis melindungi data pribadi Anda dari hacker.">
     <meta name="keywords" content="cybersecurity, keamanan siber, apa itu cybersecurity, tips keamanan data, malware, phishing, belajar cyber security">
-    <meta name="author" content="Nama Anda">
-    <meta name="robots" content="index, follow">
+    <meta name="author" content="CyberSecure Team">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <link rel="canonical" href="https://cybersecure.id/panduan-cybersecurity">
     
+    <!-- Open Graph / Facebook SEO (Untuk Social Sharing) -->
+    <meta property="og:locale" content="id_ID">
     <meta property="og:type" content="article">
     <meta property="og:title" content="Panduan Lengkap Cybersecurity: Menjaga Keamanan Data di Era Digital">
     <meta property="og:description" content="Pelajari cara melindungi diri dari ancaman siber, malware, dan hacker dengan panduan praktis ini.">
-    <meta property="og:url" content="https://domainanda.com/panduan-cybersecurity">
+    <meta property="og:url" content="https://cybersecure.id/panduan-cybersecurity">
+    <meta property="og:site_name" content="CyberSecure">
     <meta property="og:image" content="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=80">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
 
+    <!-- Twitter Card SEO -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Panduan Lengkap Cybersecurity: Menjaga Keamanan Data di Era Digital">
+    <meta name="twitter:description" content="Pelajari cara melindungi diri dari ancaman siber, malware, dan hacker dengan panduan praktis ini.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=80">
+
+    <!-- JSON-LD Schema Markup (Sangat Krusial untuk SEO Google) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Panduan Lengkap Cybersecurity: Menjaga Keamanan Data di Era Digital",
+      "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=80",
+      "genre": "Cybersecurity",
+      "keywords": "cybersecurity, keamanan siber, malware, phishing",
+      "publisher": {
+        "@type": "Organization",
+        "name": "CyberSecure",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://cybersecure.id/assets/logo.png"
+        }
+      },
+      "url": "https://cybersecure.id/panduan-cybersecurity",
+      "datePublished": "2026-06-08",
+      "dateModified": "2026-06-08",
+      "author": {
+        "@type": "Person",
+        "name": "CyberSecure Team"
+      },
+      "description": "Pelajari apa itu cybersecurity, jenis-jenis ancaman siber, dan cara melindungi data pribadi Anda."
+    }
+    </script>
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 
     <style>
-        /* CSS Reset & Base Styles */
+        /* CSS Reset & Perbaikan Kontras Warna untuk Aksesibilitas SEO */
         * {
             margin: 0;
             padding: 0;
@@ -29,8 +73,8 @@
         }
         body {
             font-family: 'Inter', sans-serif;
-            line-height: 1.6;
-            color: #333333;
+            line-height: 1.7;
+            color: #1e293b; /* Warna teks digelapkan untuk aksesibilitas/kontras */
             background-color: #f8f9fa;
         }
         .container {
@@ -39,7 +83,7 @@
             padding: 0 20px;
         }
 
-        /* Header & Navigation */
+        /* Header & Navigasi */
         header {
             background-color: #0f172a;
             color: #ffffff;
@@ -68,16 +112,18 @@
             margin-left: 20px;
         }
         nav ul li a {
-            color: #cbd5e1;
+            color: #e2e8f0; /* Kontras warna link ditingkatkan */
             text-decoration: none;
             font-weight: 600;
+            padding: 5px 10px;
             transition: color 0.3s;
         }
-        nav ul li a:hover {
+        nav ul li a:hover, nav ul li a:focus {
             color: #38bdf8;
+            outline: none;
         }
 
-        /* Main Content Layout */
+        /* Layout Utama */
         .wrapper {
             display: flex;
             margin-top: 40px;
@@ -91,14 +137,14 @@
             box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
         }
 
-        /* Article Styles */
+        /* Artikel */
         .article-meta {
             font-size: 14px;
-            color: #64748b;
+            color: #475569; /* Kontras warna meta ditingkatkan */
             margin-bottom: 15px;
         }
         h1 {
-            font-size: 32px;
+            font-size: 34px;
             color: #0f172a;
             line-height: 1.3;
             margin-bottom: 20px;
@@ -111,36 +157,36 @@
         }
         h2 {
             font-size: 24px;
-            color: #1e293b;
-            margin: 30px 0 15px 0;
+            color: #0f172a;
+            margin: 35px 0 15px 0;
             padding-bottom: 5px;
             border-bottom: 2px solid #e2e8f0;
         }
         h3 {
-            font-size: 19px;
-            color: #334155;
-            margin: 20px 0 10px 0;
+            font-size: 20px;
+            color: #1e293b;
+            margin: 25px 0 10px 0;
         }
         p {
-            margin-bottom: 15px;
-            color: #475569;
+            margin-bottom: 18px;
+            color: #334155;
             text-align: justify;
         }
         ul, ol {
             margin-bottom: 20px;
-            padding-left: 20px;
-            color: #475569;
+            padding-left: 25px;
+            color: #334155;
         }
         li {
-            margin-bottom: 8px;
+            margin-bottom: 10px;
         }
         
-        /* Highlight Box */
+        /* Box Highlight */
         .alert-box {
             background-color: #f0fdf4;
-            border-left: 4px solid #22c55e;
-            padding: 15px;
-            margin: 20px 0;
+            border-left: 5px solid #16a34a;
+            padding: 20px;
+            margin: 25px 0;
             border-radius: 0 8px 8px 0;
         }
 
@@ -169,126 +215,135 @@
         }
         .widget ul li {
             border-bottom: 1px solid #f1f5f9;
-            padding: 10px 0;
+            padding: 12px 0;
         }
         .widget ul li:last-child {
             border: none;
         }
         .widget ul li a {
-            color: #475569;
+            color: #334155;
             text-decoration: none;
+            font-weight: 500;
             transition: color 0.2s;
         }
         .widget ul li a:hover {
-            color: #38bdf8;
+            color: #0284c7;
         }
 
         /* Footer */
         footer {
             background-color: #0f172a;
-            color: #94a3b8;
+            color: #cbd5e1;
             text-align: center;
-            padding: 30px 0;
+            padding: 35px 0;
             margin-top: 60px;
             font-size: 14px;
         }
 
-        /* Responsive Design */
+        /* Tampilan Responsif (Mobile Friendly) */
         @media (max-width: 768px) {
             .wrapper {
                 flex-direction: column;
             }
             nav ul {
-                display: none; /* Menyederhanakan tampilan mobile tanpa JS */
+                display: none; 
             }
             h1 {
                 font-size: 26px;
+            }
+            main {
+                padding: 20px;
             }
         }
     </style>
 </head>
 <body>
 
+    <!-- Header & Navigasi Semantik -->
     <header>
         <div class="container nav-container">
-            <a href="#" class="logo">CyberSecure.id</a>
-            <nav>
+            <a href="https://cybersecure.id" class="logo">CyberSecure.id</a>
+            <nav aria-label="Navigasi Utama">
                 <ul>
-                    <li><a href="#">Home</a></li>
-                    <li><a href="#">Artikel</a></li>
-                    <li><a href="#">Panduan</a></li>
-                    <li><a href="#">Tentang Kami</a></li>
+                    <li><a href="https://cybersecure.id">Home</a></li>
+                    <li><a href="https://cybersecure.id/artikel">Artikel</a></li>
+                    <li><a href="https://cybersecure.id/panduan">Panduan</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
+    <!-- Konten Utama -->
     <div class="container wrapper">
         
+        <!-- Konten Utama (Semantik main dan article) -->
         <main>
             <article>
-                <div class="article-meta">Dipublikasikan pada: 8 Juni 2026 | Kategori: Keamanan Siber</div>
+                <div class="article-meta">Dipublikasikan pada: <time datetime="2026-06-08">8 Juni 2026</time> | Kategori: Keamanan Siber</div>
                 <h1>Panduan Lengkap Cybersecurity: Menjaga Keamanan Data di Era Digital</h1>
                 
-                <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80" alt="Konsep teknologi cybersecurity dengan visualisasi sirkuit digital aman" class="featured-image">
+                <!-- Gambar dengan Alt Text SEO Kaya Kata Kunci -->
+                <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80" alt="Konsep teknologi keamanan siber atau cybersecurity menggunakan visualisasi perisai digital" class="featured-image" width="800" height="500">
 
-                <p>Di era digital yang berkembang pesat seperti sekarang, data telah menjadi aset yang sangat berharga. Hampir seluruh aktivitas kita—mulai dari belanja, bekerja, hingga berkomunikasi—dilakukan secara online. Namun, kemudahan ini juga membawa risiko besar berupa ancaman kejahatan siber (cybercrime). Di sinilah pentingnya memahami <strong>cybersecurity</strong>.</p>
+                <p>Di era digital yang berkembang pesat seperti sekarang, data telah menjadi aset yang sangat berharga. Hampir seluruh aktivitas kita—mulai dari belanja, bekerja, hingga berkomunikasi—dilakukan secara online. Namun, kemudahan ini juga membawa risiko besar berupa ancaman kejahatan siber (*cybercrime*). Di sinilah pentingnya memahami <strong>cybersecurity</strong>.</p>
 
                 <h2>Apa Itu Cybersecurity?</h2>
-                <p>Cybersecurity atau keamanan siber adalah praktik untuk melindungi perangkat komputer, server, perangkat seluler, sistem elektronik, jaringan, dan data dari serangan digital yang berbahaya. Tujuan utamanya adalah untuk menjamin kerahasiaan (confidentiality), integritas (integrity), dan ketersediaan (availability) data.</p>
+                <p>Cybersecurity atau keamanan siber adalah praktik untuk melindungi perangkat komputer, server, perangkat seluler, sistem elektronik, jaringan, dan data dari serangan digital yang berbahaya. Tujuan utamanya adalah untuk menjamin kerahasiaan (*confidentiality*), integritas (*integrity*), dan ketersediaan (*availability*) data.</p>
 
                 <h2>Jenis-Jenis Ancaman Siber yang Paling Umum</h2>
-                <p>Para peretas (hacker) terus mengembangkan metode baru untuk membobol sistem. Berikut adalah beberapa jenis ancaman siber yang paling sering terjadi:</p>
+                <p>Para peretas (*hacker*) terus mengembangkan metode baru untuk membobol sistem. Berikut adalah beberapa jenis ancaman siber yang paling sering terjadi:</p>
                 
                 <h3>1. Malware (Malicious Software)</h3>
                 <p>Malware adalah perangkat lunak berbahaya yang dirancang untuk merusak atau menyusup ke dalam komputer tanpa izin pemiliknya. Jenis malware meliputi virus, ransomware, spyware, dan trojan. Ransomware, misalnya, dapat mengunci data Anda dan meminta uang tebusan.</p>
 
                 <h3>2. Phishing</h3>
-                <p>Phishing adalah teknik penipuan di mana pelaku menyamar sebagai institusi resmi (seperti bank atau layanan populer) melalui email atau pesan teks. Tujuannya adalah memancing korban agar memberikan informasi sensitif seperti password dan nomor kartu kredit.</p>
+                <p>Phishing adalah teknik penipuan di mana pelaku menyamar sebagai institusi resmi (seperti bank atau layanan populer) melalui email atau pesan teks. Tujuannya adalah memancing korban agar memberikan informasi sensitif seperti *password* dan nomor kartu kredit.</p>
 
                 <h3>3. Serangan Man-in-the-Middle (MitM)</h3>
                 <p>Serangan ini terjadi ketika peretas menyusup ke dalam komunikasi antara dua pihak (misalnya, saat Anda menggunakan Wi-Fi publik yang tidak aman) untuk mencuri data yang sedang ditransmisikan.</p>
 
                 <div class="alert-box">
-                    <strong>Penting Diketahui:</strong> Lebih dari 80% serangan siber berhasil dilakukan karena faktor kelalaian manusia (*human error*), seperti menggunakan kata sandi yang mudah ditebak.
+                    <strong>Fakta Keamanan Siber:</strong> Lebih dari 80% serangan siber berhasil dilakukan karena faktor kelalaian manusia (*human error*), seperti penggunaan kata sandi yang lemah.
                 </div>
 
                 <h2>Langkah Praktis Melindungi Data Pribadi Anda</h2>
                 <p>Anda tidak perlu menjadi ahli IT untuk menjaga keamanan data diri sendiri. Anda bisa memulainya dengan langkah-langkah dasar berikut:</p>
                 <ol>
-                    <li><strong>Gunakan Password yang Kuat dan Unik:</strong> Hindari menggunakan tanggal lahir atau nama. Kombinasikan huruf besar, huruf kecil, angka, dan simbol. Jangan gunakan password yang sama untuk akun yang berbeda.</li>
-                    <li><strong>Aktifkan Two-Factor Authentication (2FA):</strong> Fitur ini memberikan lapisan keamanan ganda. Selain password, Anda akan diminta memasukkan kode verifikasi yang dikirim ke HP Anda.</li>
-                    <li><strong>Waspada terhadap Link Asing:</strong> Jangan pernah mengklik tautan atau mengunduh lampiran dari email atau pesan yang mencurigakan.</li>
-                    <li><strong>Perbarui Perangkat Lunak Secara Rutin:</strong> Update sistem operasi dan aplikasi Anda segera setelah pembaruan tersedia, karena pembaruan tersebut biasanya menutup celah keamanan (bug) yang bisa dieksploitasi hacker.</li>
-                    <li><strong>Hindari Transaksi di Wi-Fi Publik:</strong> Jangan membuka mobile banking atau memasukkan data penting saat terhubung ke Wi-Fi gratis di tempat umum. Gunakan VPN jika terpaksa.</li>
+                    <li><strong>Gunakan Password yang Kuat dan Unik:</strong> Hindari menggunakan tanggal lahir. Kombinasikan huruf besar, angka, dan simbol.</li>
+                    <li><strong>Aktifkan Two-Factor Authentication (2FA):</strong> Fitur ini memberikan lapisan keamanan ganda menggunakan kode verifikasi ke ponsel Anda.</li>
+                    <li><strong>Waspada terhadap Link Asing:</strong> Jangan pernah mengklik tautan atau mengunduh lampiran dari email yang mencurigakan.</li>
+                    <li><strong>Perbarui Perangkat Lunak Secara Rutin:</strong> *Update* sistem operasi Anda segera untuk menutup celah keamanan (*bug*).</li>
+                    <li><strong>Hindari Transaksi di Wi-Fi Publik:</strong> Gunakan VPN atau jaringan seluler pribadi saat mengakses mobile banking di tempat umum.</li>
                 </ol>
 
                 <h2>Kesimpulan</h2>
-                <p>Cybersecurity bukanlah opsi, melainkan kebutuhan di zaman modern ini. Dengan memahami jenis ancaman yang ada dan menerapkan langkah pencegahan dasar, kita dapat meminimalkan risiko menjadi korban kejahatan siber. Mulailah amankan aset digital Anda hari ini demi kenyamanan masa depan.</p>
+                <p>Cybersecurity bukanlah opsi, melainkan kebutuhan di zaman modern ini. Dengan memahami jenis ancaman yang ada dan menerapkan langkah pencegahan dasar, kita dapat meminimalkan risiko menjadi korban kejahatan siber. Mulailah amankan aset digital Anda hari ini.</p>
             </article>
         </main>
 
+        <!-- Sidebar / Widget Area -->
         <aside>
             <div class="widget">
-                <h4>Artikel Populer</h4>
+                <h4>Artikel Terkait</h4>
                 <ul>
-                    <li><a href="#">Cara Kerja Ransomware dan Cara Mencegahnya</a></li>
-                    <li><a href="#">Mengenal Apa Itu VPN dan Manfaatnya</a></li>
-                    <li><a href="#">5 Aplikasi Password Manager Terbaik 2026</a></li>
+                    <li><a href="https://cybersecure.id/artikel/cara-kerja-ransomware">Cara Kerja Ransomware dan Cara Mencegahnya</a></li>
+                    <li><a href="https://cybersecure.id/artikel/apa-itu-vpn">Mengenal Apa Itu VPN dan Manfaatnya</a></li>
+                    <li><a href="https://cybersecure.id/artikel/password-manager">5 Aplikasi Password Manager Terbaik</a></li>
                 </ul>
             </div>
             
             <div class="widget">
-                <h4>Tentang Penulis</h4>
-                <p style="font-size: 14px; margin: 0;">Blog ini didedikasikan untuk mengedukasi masyarakat tentang pentingnya privasi data dan keamanan informasi di dunia internet.</p>
+                <h4>Tentang Kami</h4>
+                <p style="font-size: 14px; margin: 0;">CyberSecure.id adalah media edukasi independen yang membahas keamanan informasi, privasi data, dan tren teknologi siber terbaru.</p>
             </div>
         </aside>
 
     </div>
 
+    <!-- Footer Semantik -->
     <footer>
         <div class="container">
-            <p>&copy; 2026 CyberSecure.id. Semua Hak Dilindungi. Dibuat dengan Standar SEO Tinggi.</p>
+            <p>&copy; 2026 CyberSecure.id. Semua Hak Dilindungi.</p>
         </div>
     </footer>
 
