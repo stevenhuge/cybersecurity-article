@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Panduan Lengkap Cybersecurity: Menjaga Keamanan Data di Era Digital</title>
+    <meta name="description" content="Pelajari apa itu cybersecurity, jenis-jenis ancaman cyber seperti malware dan phishing, serta panduan praktis melindungi data pribadi Anda dari hacker.">
+    <meta name="keywords" content="cybersecurity, keamanan siber, apa itu cybersecurity, tips keamanan data, malware, phishing, belajar cyber security">
+    <meta name="author" content="Nama Anda">
+    <meta name="robots" content="index, follow">
+    
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Panduan Lengkap Cybersecurity: Menjaga Keamanan Data di Era Digital">
+    <meta property="og:description" content="Pelajari cara melindungi diri dari ancaman siber, malware, dan hacker dengan panduan praktis ini.">
+    <meta property="og:url" content="https://domainanda.com/panduan-cybersecurity">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=80">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* CSS Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #333333;
+            background-color: #f8f9fa;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: #0f172a;
+            color: #ffffff;
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: #38bdf8;
+            text-decoration: none;
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        nav ul li {
+            margin-left: 20px;
+        }
+        nav ul li a {
+            color: #cbd5e1;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+        nav ul li a:hover {
+            color: #38bdf8;
+        }
+
+        /* Main Content Layout */
+        .wrapper {
+            display: flex;
+            margin-top: 40px;
+            gap: 30px;
+        }
+        main {
+            flex: 2;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+        }
+
+        /* Article Styles */
+        .article-meta {
+            font-size: 14px;
+            color: #64748b;
+            margin-bottom: 15px;
+        }
+        h1 {
+            font-size: 32px;
+            color: #0f172a;
+            line-height: 1.3;
+            margin-bottom: 20px;
+        }
+        .featured-image {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin-bottom: 25px;
+        }
+        h2 {
+            font-size: 24px;
+            color: #1e293b;
+            margin: 30px 0 15px 0;
+            padding-bottom: 5px;
+            border-bottom: 2px solid #e2e8f0;
+        }
+        h3 {
+            font-size: 19px;
+            color: #334155;
+            margin: 20px 0 10px 0;
+        }
+        p {
+            margin-bottom: 15px;
+            color: #475569;
+            text-align: justify;
+        }
+        ul, ol {
+            margin-bottom: 20px;
+            padding-left: 20px;
+            color: #475569;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        
+        /* Highlight Box */
+        .alert-box {
+            background-color: #f0fdf4;
+            border-left: 4px solid #22c55e;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        /* Sidebar */
+        aside {
+            flex: 1;
+            height: fit-content;
+        }
+        .widget {
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+        }
+        .widget h4 {
+            font-size: 18px;
+            color: #0f172a;
+            margin-bottom: 15px;
+            border-left: 4px solid #38bdf8;
+            padding-left: 10px;
+        }
+        .widget ul {
+            list-style: none;
+            padding: 0;
+        }
+        .widget ul li {
+            border-bottom: 1px solid #f1f5f9;
+            padding: 10px 0;
+        }
+        .widget ul li:last-child {
+            border: none;
+        }
+        .widget ul li a {
+            color: #475569;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        .widget ul li a:hover {
+            color: #38bdf8;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0f172a;
+            color: #94a3b8;
+            text-align: center;
+            padding: 30px 0;
+            margin-top: 60px;
+            font-size: 14px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .wrapper {
+                flex-direction: column;
+            }
+            nav ul {
+                display: none; /* Menyederhanakan tampilan mobile tanpa JS */
+            }
+            h1 {
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <a href="#" class="logo">CyberSecure.id</a>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Artikel</a></li>
+                    <li><a href="#">Panduan</a></li>
+                    <li><a href="#">Tentang Kami</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container wrapper">
+        
+        <main>
+            <article>
+                <div class="article-meta">Dipublikasikan pada: 8 Juni 2026 | Kategori: Keamanan Siber</div>
+                <h1>Panduan Lengkap Cybersecurity: Menjaga Keamanan Data di Era Digital</h1>
+                
+                <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80" alt="Konsep teknologi cybersecurity dengan visualisasi sirkuit digital aman" class="featured-image">
+
+                <p>Di era digital yang berkembang pesat seperti sekarang, data telah menjadi aset yang sangat berharga. Hampir seluruh aktivitas kita—mulai dari belanja, bekerja, hingga berkomunikasi—dilakukan secara online. Namun, kemudahan ini juga membawa risiko besar berupa ancaman kejahatan siber (cybercrime). Di sinilah pentingnya memahami <strong>cybersecurity</strong>.</p>
+
+                <h2>Apa Itu Cybersecurity?</h2>
+                <p>Cybersecurity atau keamanan siber adalah praktik untuk melindungi perangkat komputer, server, perangkat seluler, sistem elektronik, jaringan, dan data dari serangan digital yang berbahaya. Tujuan utamanya adalah untuk menjamin kerahasiaan (confidentiality), integritas (integrity), dan ketersediaan (availability) data.</p>
+
+                <h2>Jenis-Jenis Ancaman Siber yang Paling Umum</h2>
+                <p>Para peretas (hacker) terus mengembangkan metode baru untuk membobol sistem. Berikut adalah beberapa jenis ancaman siber yang paling sering terjadi:</p>
+                
+                <h3>1. Malware (Malicious Software)</h3>
+                <p>Malware adalah perangkat lunak berbahaya yang dirancang untuk merusak atau menyusup ke dalam komputer tanpa izin pemiliknya. Jenis malware meliputi virus, ransomware, spyware, dan trojan. Ransomware, misalnya, dapat mengunci data Anda dan meminta uang tebusan.</p>
+
+                <h3>2. Phishing</h3>
+                <p>Phishing adalah teknik penipuan di mana pelaku menyamar sebagai institusi resmi (seperti bank atau layanan populer) melalui email atau pesan teks. Tujuannya adalah memancing korban agar memberikan informasi sensitif seperti password dan nomor kartu kredit.</p>
+
+                <h3>3. Serangan Man-in-the-Middle (MitM)</h3>
+                <p>Serangan ini terjadi ketika peretas menyusup ke dalam komunikasi antara dua pihak (misalnya, saat Anda menggunakan Wi-Fi publik yang tidak aman) untuk mencuri data yang sedang ditransmisikan.</p>
+
+                <div class="alert-box">
+                    <strong>Penting Diketahui:</strong> Lebih dari 80% serangan siber berhasil dilakukan karena faktor kelalaian manusia (*human error*), seperti menggunakan kata sandi yang mudah ditebak.
+                </div>
+
+                <h2>Langkah Praktis Melindungi Data Pribadi Anda</h2>
+                <p>Anda tidak perlu menjadi ahli IT untuk menjaga keamanan data diri sendiri. Anda bisa memulainya dengan langkah-langkah dasar berikut:</p>
+                <ol>
+                    <li><strong>Gunakan Password yang Kuat dan Unik:</strong> Hindari menggunakan tanggal lahir atau nama. Kombinasikan huruf besar, huruf kecil, angka, dan simbol. Jangan gunakan password yang sama untuk akun yang berbeda.</li>
+                    <li><strong>Aktifkan Two-Factor Authentication (2FA):</strong> Fitur ini memberikan lapisan keamanan ganda. Selain password, Anda akan diminta memasukkan kode verifikasi yang dikirim ke HP Anda.</li>
+                    <li><strong>Waspada terhadap Link Asing:</strong> Jangan pernah mengklik tautan atau mengunduh lampiran dari email atau pesan yang mencurigakan.</li>
+                    <li><strong>Perbarui Perangkat Lunak Secara Rutin:</strong> Update sistem operasi dan aplikasi Anda segera setelah pembaruan tersedia, karena pembaruan tersebut biasanya menutup celah keamanan (bug) yang bisa dieksploitasi hacker.</li>
+                    <li><strong>Hindari Transaksi di Wi-Fi Publik:</strong> Jangan membuka mobile banking atau memasukkan data penting saat terhubung ke Wi-Fi gratis di tempat umum. Gunakan VPN jika terpaksa.</li>
+                </ol>
+
+                <h2>Kesimpulan</h2>
+                <p>Cybersecurity bukanlah opsi, melainkan kebutuhan di zaman modern ini. Dengan memahami jenis ancaman yang ada dan menerapkan langkah pencegahan dasar, kita dapat meminimalkan risiko menjadi korban kejahatan siber. Mulailah amankan aset digital Anda hari ini demi kenyamanan masa depan.</p>
+            </article>
+        </main>
+
+        <aside>
+            <div class="widget">
+                <h4>Artikel Populer</h4>
+                <ul>
+                    <li><a href="#">Cara Kerja Ransomware dan Cara Mencegahnya</a></li>
+                    <li><a href="#">Mengenal Apa Itu VPN dan Manfaatnya</a></li>
+                    <li><a href="#">5 Aplikasi Password Manager Terbaik 2026</a></li>
+                </ul>
+            </div>
+            
+            <div class="widget">
+                <h4>Tentang Penulis</h4>
+                <p style="font-size: 14px; margin: 0;">Blog ini didedikasikan untuk mengedukasi masyarakat tentang pentingnya privasi data dan keamanan informasi di dunia internet.</p>
+            </div>
+        </aside>
+
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 CyberSecure.id. Semua Hak Dilindungi. Dibuat dengan Standar SEO Tinggi.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
